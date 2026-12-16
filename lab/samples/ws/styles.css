@@ -1,0 +1,19 @@
+:root {
+  --femme-hair: #f599af;
+  --femme-bg: #0e0a0c;
+}
+
+.bar > .shot:hover,
+#counter::after {
+  color: var(--femme-hair);
+  background: rgb(14 10 12 / 80%);
+  border: 1px solid #251e21;
+  transition: opacity 120ms ease-in-out;
+  colr: red;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    font: 500 14px/1.5 "Geist", sans-serif !important;
+  }
+}

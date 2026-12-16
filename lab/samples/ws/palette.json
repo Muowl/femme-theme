@@ -1,0 +1,8 @@
+{
+  "name": "Femme",
+  "version": "0.1.0",
+  "dark": true,
+  "accent": "#f79cb1",
+  "shots": [1, 2, 3],
+  "bartender": null
+}

@@ -1,0 +1,171 @@
+{
+  "name": "Femme",
+  "version": "0.1.1",
+  "description": "Palette inspired by Femme Soule (Drunken Goddess Reflux) with the restraint of Vercel/Geist. Single source of truth: every theme (VS Code, terminal, UI) is generated from this file.",
+  "concept": "Outfit = Vercel (black, grays, hairlines). Hair and eyes = our own touch (pink and red). The bar = atmosphere (plum black, magenta neon, absinthe green).",
+
+  "references": {
+    "hair":        { "hex": "#f599af", "oklch": "0.782 0.113 4.5",  "from": "Hair, in-game screenshot" },
+    "hairHighlight": { "hex": "#fde6ea", "oklch": "0.945 0.026 5.7", "from": "Hair highlight, character sheet" },
+    "hairOmbre":   { "hex": "#d17f96", "oklch": "0.690 0.105 2.1",  "from": "Hair tips (ombré), in-game" },
+    "blush":       { "hex": "#f8acb4", "oklch": "0.819 0.090 12.3", "from": "Cheeks, in-game" },
+    "banner":      { "hex": "#fed2e4", "oklch": "0.906 0.054 351.7", "from": "Title banner on the character sheet" },
+    "iris":        { "hex": "#f34771", "oklch": "0.654 0.208 10.8", "from": "Red eye, character sheet" },
+    "hud":         { "hex": "#fd005b", "oklch": "0.633 0.253 13.5", "from": "'Femme's Deception' HUD bar" },
+    "femmeBar":    { "hex": "#ae029e", "oklch": "0.518 0.231 333.5", "from": "FEMME score bar" },
+    "neonShelf":   { "hex": "#e66fbb", "oklch": "0.705 0.171 343.3", "from": "Glow of the bottles on the shelf" },
+    "skullEyes":   { "hex": "#8bd62c", "oklch": "0.797 0.205 131.4", "from": "Goat skull eyes" },
+    "youBar":      { "hex": "#108a1f", "oklch": "0.552 0.174 143.9", "from": "YOU score bar" },
+    "blouseLilac": { "hex": "#a298a2", "oklch": "0.691 0.018 325.8", "from": "Lilac shadow of the blouse" },
+    "hornDark":    { "hex": "#373338", "oklch": "0.327 0.010 319.5", "from": "Dark horn" },
+    "hornLight":   { "hex": "#b2b2b2", "oklch": "0.764 0.000 0",    "from": "Light horn" },
+    "barWood":     { "hex": "#100c0d", "oklch": "0.160 0.007 1.1",  "from": "Dark wood of the bar" },
+    "barPlum":     { "hex": "#270f1b", "oklch": "0.210 0.044 350.3", "from": "Plum shadows from the video" }
+  },
+
+  "variants": {
+    "dark": {
+      "label": "Femme",
+      "type": "dark",
+      "neutral": {
+        "bgDeep":       "#080607",
+        "bg":           "#0e0a0c",
+        "surface1":     "#161113",
+        "surface2":     "#1e171a",
+        "border":       "#251e21",
+        "borderStrong": "#352c30",
+        "disabled":     "#594f55",
+        "fg4":          "#756b74",
+        "fg3":          "#8e818e",
+        "fg2":          "#b1a5af",
+        "fg":           "#eee7ea",
+        "fgStrong":     "#fcf9fa"
+      },
+      "accent": {
+        "accent":      "#f79cb1",
+        "accentText":  "#f79cb1",
+        "accentFill":  "#f79cb1",
+        "accentHover": "#feb2c3",
+        "onAccent":    "#0e0a0c",
+        "accentSoft":  "#fde6ea"
+      },
+      "hue": {
+        "hair":     "#f79cb1",
+        "iris":     "#fb566a",
+        "reflux":   "#fd3064",
+        "neon":     "#df6dcc",
+        "lilac":    "#b4a1fc",
+        "absinthe": "#9dde56",
+        "amber":    "#f9ba5f",
+        "glass":    "#4ed3e1"
+      },
+      "bracket": ["#b1a5af", "#d299a5", "#aca3d4"],
+      "ansi": {
+        "black":         "#342b2f",
+        "red":           "#fb566a",
+        "green":         "#9dde56",
+        "yellow":        "#f9ba5f",
+        "blue":          "#9ca6f9",
+        "magenta":       "#df6dcc",
+        "cyan":          "#4ed3e1",
+        "white":         "#b1a5af",
+        "brightBlack":   "#756b74",
+        "brightRed":     "#ff879a",
+        "brightGreen":   "#b5f07b",
+        "brightYellow":  "#fed48c",
+        "brightBlue":    "#c2cafe",
+        "brightMagenta": "#fea2dc",
+        "brightCyan":    "#88e6f0",
+        "brightWhite":   "#fcf9fa"
+      }
+    },
+
+    "light": {
+      "label": "Femme Light",
+      "type": "light",
+      "neutral": {
+        "bgDeep":       "#fbf8f9",
+        "bg":           "#fffdfe",
+        "surface1":     "#f9f4f6",
+        "surface2":     "#f2ecee",
+        "border":       "#e8e2e4",
+        "borderStrong": "#d6ced2",
+        "disabled":     "#a59ba1",
+        "fg4":          "#877c85",
+        "fg3":          "#786c78",
+        "fg2":          "#645a63",
+        "fg":           "#1f171a",
+        "fgStrong":     "#0e0a0c"
+      },
+      "accent": {
+        "accent":      "#cd597b",
+        "accentText":  "#b6335f",
+        "accentFill":  "#b6335f",
+        "accentHover": "#a52b55",
+        "onAccent":    "#ffffff",
+        "accentSoft":  "#fed2e4"
+      },
+      "hue": {
+        "hair":     "#8f3955",
+        "iris":     "#cf1743",
+        "reflux":   "#d60b4d",
+        "neon":     "#a02192",
+        "lilac":    "#684bb5",
+        "absinthe": "#308319",
+        "amber":    "#a96506",
+        "glass":    "#107c8b"
+      },
+      "bracket": ["#645a63", "#8d4c5d", "#655992"],
+      "ansi": {
+        "black":         "#1f171a",
+        "red":           "#cf1743",
+        "green":         "#308319",
+        "yellow":        "#a96506",
+        "blue":          "#654db6",
+        "magenta":       "#a02192",
+        "cyan":          "#107c8b",
+        "white":         "#645a63",
+        "brightBlack":   "#786c78",
+        "brightRed":     "#dc3863",
+        "brightGreen":   "#449630",
+        "brightYellow":  "#be7c1c",
+        "brightBlue":    "#7c5ec2",
+        "brightMagenta": "#ba469f",
+        "brightCyan":    "#2d8f9e",
+        "brightWhite":   "#877c85"
+      }
+    }
+  },
+
+  "roles": {
+    "syntax": {
+      "comment":     "fg3",
+      "variable":    "fg",
+      "property":    "fg",
+      "punctuation": "fg2",
+      "operator":    "fg2",
+      "keyword":     "iris",
+      "tag":         "iris",
+      "function":    "lilac",
+      "link":        "lilac",
+      "type":        "neon",
+      "string":      "absinthe",
+      "constant":    "hair",
+      "escape":      "hair",
+      "heading":     "hair",
+      "key":         "glass",
+      "attribute":   "glass",
+      "regex":       "glass"
+    },
+    "status": {
+      "error":    "reflux",
+      "warning":  "amber",
+      "info":     "lilac",
+      "success":  "absinthe",
+      "added":    "absinthe",
+      "modified": "amber",
+      "deleted":  "reflux",
+      "conflict": "neon"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "femme-theme",
+  "displayName": "Femme",
+  "description": "Dark and light themes inspired by Femme Soule from Drunken Goddess Reflux, with Vercel-style restraint.",
+  "version": "0.1.1",
+  "publisher": "muowl",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Muowl/femme-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Muowl/femme-theme/issues"
+  },
+  "homepage": "https://github.com/Muowl/femme-theme#readme",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color theme",
+    "dark",
+    "dark theme",
+    "light",
+    "light theme",
+    "pink",
+    "minimal",
+    "vercel",
+    "femme"
+  ],
+  "galleryBanner": {
+    "color": "#0e0a0c",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Femme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/femme-color-theme.json"
+      },
+      {
+        "label": "Femme Light",
+        "uiTheme": "vs",
+        "path": "./themes/femme-light-color-theme.json"
+      }
+    ]
+  }
+}

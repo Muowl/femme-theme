@@ -1,0 +1,17 @@
+# Official reference art: kept locally for color sampling only, never published
+/*.png
+/*.jpg
+/*.jpeg
+/*.mp4
+
+# Build output
+*.vsix
+node_modules/
+
+# Lab output (curated screenshots live in assets/screenshots/)
+lab/shots/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.claude/
