@@ -12,7 +12,7 @@ const SAMPLE = [
   "⟦keyword|import⟧ ⟦punctuation|{⟧ ⟦variable|useState⟧ ⟦punctuation|}⟧ ⟦keyword|from⟧ ⟦string|\"react\"⟧⟦punctuation|;⟧",
   "⟦keyword|import⟧ ⟦keyword|type⟧ ⟦punctuation|{⟧ ⟦type|Shot⟧ ⟦punctuation|}⟧ ⟦keyword|from⟧ ⟦string|\"./bar\"⟧⟦punctuation|;⟧",
   "",
-  "⟦keyword|const⟧ ⟦constant|MAX_SHOTS⟧ ⟦operator|=⟧ ⟦constant|3⟧⟦punctuation|;⟧",
+  "⟦keyword|const⟧ ⟦variable|MAX_SHOTS⟧ ⟦operator|=⟧ ⟦constant|3⟧⟦punctuation|;⟧",
   "",
   "⟦keyword|interface⟧ ⟦type|Props⟧ ⟦punctuation|{⟧",
   "  ⟦variable|rival⟧⟦operator|:⟧ ⟦type|string⟧⟦punctuation|;⟧",
@@ -25,7 +25,7 @@ const SAMPLE = [
   "",
   "  ⟦keyword|return⟧ ⟦punctuation|(⟧",
   "    ⟦punctuation|<⟧⟦type|Table⟧ ⟦attribute|className⟧⟦operator|=⟧⟦string|\"bar\"⟧ ⟦attribute|onPour⟧⟦operator|=⟧⟦keyword|{⟧⟦punctuation|()⟧ ⟦keyword|=>⟧ ⟦function|setShots⟧⟦punctuation|([⟧⟦operator|...⟧⟦variable|shots⟧⟦punctuation|,⟧ ⟦function|pour⟧⟦punctuation|()])⟧⟦keyword|}⟧⟦punctuation|>⟧",
-  "      ⟦keyword|{⟧⟦variable|shots⟧⟦punctuation|.⟧⟦property|length⟧ ⟦operator|>=⟧ ⟦constant|MAX_SHOTS⟧ ⟦operator|?⟧ ⟦string|\"Triple!\"⟧ ⟦operator|:⟧ ⟦string|`⟧⟦keyword|${⟧⟦variable|rival⟧⟦keyword|}⟧⟦string|, drink?⟧⟦escape|\\n⟧⟦string|`⟧⟦keyword|}⟧",
+  "      ⟦keyword|{⟧⟦variable|shots⟧⟦punctuation|.⟧⟦property|length⟧ ⟦operator|>=⟧ ⟦variable|MAX_SHOTS⟧ ⟦operator|?⟧ ⟦string|\"Triple!\"⟧ ⟦operator|:⟧ ⟦string|`⟧⟦keyword|${⟧⟦variable|rival⟧⟦keyword|}⟧⟦string|, drink?⟧⟦escape|\\n⟧⟦string|`⟧⟦keyword|}⟧",
   "    ⟦punctuation|</⟧⟦type|Table⟧⟦punctuation|>⟧",
   "  ⟦punctuation|);⟧",
   "⟦punctuation|}⟧",
@@ -76,8 +76,8 @@ function mock(variant, roles) {
   --bg:${t.bg};--deep:${t.bgDeep};--s1:${t.surface1};--s2:${t.surface2};--bd:${t.border};--bds:${t.borderStrong};
   --fg:${t.fg};--fg2:${t.fg2};--fg3:${t.fg3};--fg4:${t.fg4};--dis:${t.disabled};
   --ac:${t.accent};--acf:${t.accentFill};--onac:${t.onAccent};--act:${t.accentText};
-  --sel:${over(t.accent + (t.isDark ? '40' : '33'), t.bg)};--line:${over(t.fg + (t.isDark ? '09' : '08'), t.bg)};
-  --tint:${over(t.accent + '24', t.bg)};--neon:${t.neon};">
+  --sel:${over(t.accent + (t.isDark ? '29' : '21'), t.bg)};--line:${over(t.fg + (t.isDark ? '09' : '08'), t.bg)};
+  --tint:${over(t.accent + '1f', t.bg)};--neon:${t.neon};">
   <div class="title"><span class="dots"><i></i><i></i><i></i></span><span class="cmd">femme — bar.tsx</span></div>
   <div class="body">
     <div class="activity">

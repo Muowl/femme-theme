@@ -2,7 +2,7 @@
   "name": "femme-theme",
   "displayName": "Femme",
   "description": "Dark and light themes inspired by Femme Soule from Drunken Goddess Reflux, with Vercel-style restraint.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "publisher": "muowl",
   "license": "MIT",
   "icon": "images/icon.png",

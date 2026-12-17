@@ -36,12 +36,12 @@ Green against pink comes from the game's own scoreboard (FEMME × YOU), which al
 
 ## Variants
 
-- **Femme** (dark): background `#0e0a0c`, text `#eee7ea`, accent `#f79cb1`
-- **Femme Light**: background `#fffdfe`, text `#1f171a`, accent `#cd597b` (buttons `#b6335f`)
+- **Femme** (dark): background `#0e0a0c`, text `#ece5e8`, accent `#f1a0b1`
+- **Femme Light**: background `#fffdfe`, text `#20181b`, accent `#b85972` (buttons `#a33a5a`)
 
 ![Femme Light](assets/screenshots/hero-light.png)
 
-Every syntax color passes WCAG AA (≥ 4.5:1) in both variants. Syntax roles keep a perceptual distance from each other (ΔE OKLab ≥ 0.12) and every accent keeps one from the base text (ΔE ≥ 0.17). The second rule came from testing in a real VS Code: below it, pastel tones at 14px read as white. Run `npm run check` for the full report.
+Every syntax and status color passes WCAG AA (≥ 4.5:1) in both variants on the editor background, active line, widgets, selection, sidebar highlight, and active search match. Syntax roles keep a perceptual distance from each other (ΔE OKLab ≥ 0.10), every accent keeps one from the base text (ΔE ≥ 0.17), and keywords stay separated from errors (ΔH ≥ 20°). Run `npm run check` for the full report (including APCA Lc).
 
 Tested in VS Code 1.151 with TypeScript/TSX, C, C++, C#, Go, Java, Python, Rust, CSS, Markdown and JSON ([dark](assets/screenshots/langs-dark.png), [light](assets/screenshots/langs-light.png)).
 

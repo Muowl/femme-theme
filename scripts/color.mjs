@@ -59,3 +59,21 @@ export function deltaE(a, b) {
     C1 * Math.sin(H1 * r) - C2 * Math.sin(H2 * r),
   );
 }
+
+/** APCA-W3 0.0.98G-4g perceived lightness contrast (positive = dark on light, negative = light on dark) */
+export function apcaLc(txt, bg) {
+  const y = (h) => {
+    const [r, g, b] = hex2rgb(h);
+    const v = r ** 2.4 * 0.2126729 + g ** 2.4 * 0.7151522 + b ** 2.4 * 0.072175;
+    return v > 0.022 ? v : v + (0.022 - v) ** 1.414;
+  };
+  const Yt = y(txt);
+  const Yb = y(bg);
+  if (Math.abs(Yb - Yt) < 0.0005) return 0;
+  if (Yb > Yt) {
+    const s = (Yb ** 0.56 - Yt ** 0.57) * 1.14;
+    return (s < 0.1 ? 0 : s - 0.027) * 100;
+  }
+  const s = (Yb ** 0.65 - Yt ** 0.62) * 1.14;
+  return (s > -0.1 ? 0 : s + 0.027) * 100;
+}

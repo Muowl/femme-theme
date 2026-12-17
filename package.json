@@ -1,7 +1,7 @@
 {
   "name": "femme",
   "private": true,
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Femme color system: one palette that generates themes for VS Code (and, later, terminals and UI).",
   "type": "module",
   "scripts": {
